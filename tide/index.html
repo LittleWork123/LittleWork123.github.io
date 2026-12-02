@@ -30,7 +30,7 @@ background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));-webkit-backgrou
 #hero .scrim{position:absolute;inset:0;background:
 radial-gradient(130% 95% at 50% 8%,transparent 25%,var(--bg) 94%),
 linear-gradient(180deg,rgba(6,7,12,.62),rgba(6,7,12,.18) 42%,var(--bg) 96%)}
-#hero .in{position:relative;z-index:2;text-align:center;padding:120px 20px 70px;max-width:1060px}
+#hero .in{position:relative;z-index:2;text-align:center;padding:120px 20px 70px;max-width:min(1060px,100vw)}
 .badge{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:10px;
 letter-spacing:.24em;text-transform:uppercase;color:#c3cade;border:1px solid var(--line);
 border-radius:99px;padding:7px 15px;background:rgba(10,12,20,.45);backdrop-filter:blur(8px)}
@@ -39,8 +39,8 @@ border-radius:99px;padding:7px 15px;background:rgba(10,12,20,.45);backdrop-filte
 #hero h1 .grad{background:linear-gradient(93deg,var(--c1) 0%,var(--c2) 50%,var(--c3) 100%);
 -webkit-background-clip:text;background-clip:text;color:transparent}
 #hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400}
-#hero .sub{margin:20px auto 0;max-width:720px;font-family:var(--serif);font-style:italic;
-font-size:clamp(16px,2vw,22px);color:#ccd3e8;text-shadow:0 2px 22px rgba(0,0,0,.8)}
+#hero .sub{margin:20px auto 0;width:max-content;max-width:100%;white-space:nowrap;overflow-x:auto;text-align:start;
+font-family:var(--serif);font-style:italic;font-size:clamp(14px,2vw,22px);color:#ccd3e8;text-shadow:0 2px 22px rgba(0,0,0,.8)}
 .authors{margin:30px 0 4px;font-size:15.5px;font-weight:600;line-height:1.85;text-shadow:0 2px 16px rgba(0,0,0,.9)}
 .authors sup{font-size:.66em;color:var(--c1)}
 .affil{margin:0 0 30px;color:#aab2cc;font-size:12.5px;text-shadow:0 2px 12px rgba(0,0,0,.9)}
@@ -144,8 +144,7 @@ font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 <div class="in">
   <span class="badge"><i></i>unified video editing &amp; generation</span>
   <h1><span class="grad">TIDE</span><br><em>Task-Isolated Diffusion</em></h1>
-  <p class="sub">One diffusion model for instruction editing, reference-guided editing,
-  and subject-driven generation.</p>
+  <p class="sub">One diffusion model for instruction editing, reference-guided editing, and subject-driven generation.</p>
   
 <p class="authors">
 Qi Liu<sup>1,*</sup>, Gang Yue<sup>*</sup>, Mingyu Yin, Lisai Zhang,
